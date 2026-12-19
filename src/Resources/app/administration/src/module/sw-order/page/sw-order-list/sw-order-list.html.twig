@@ -8,3 +8,14 @@
     {% endblock %}
 
 {% endblock %}
+
+{% block sw_order_list_bulk_edit_grid_columns_order_date %}
+    {% parent() %}
+
+    {% block sw_order_list_bulk_edit_grid_columns_trackingcodes %}
+        <template #column-deliveries="{ item }">
+            {{ getTrackingNumbers(item) }}
+        </template>
+    {% endblock %}
+
+{% endblock %}

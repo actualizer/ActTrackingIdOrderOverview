@@ -1,3 +1,8 @@
+# 1.0.7
+
+- The bulk edit dialog of the order overview shows the tracking numbers instead of raw delivery data.
+- Tested with Shopware 6.7.17.1.
+
 # 1.0.6
 
 - The plugin configuration page explains the plugin in an info box.
